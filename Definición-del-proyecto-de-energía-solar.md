@@ -31,7 +31,7 @@ El grupo de trabajo es capaz de elaborar un proyecto de implementación de energ
 * Delimitación del proyecto. 
 * Determinar estado de impermeabilizante del techo.
 * Layout de los componentes en la estructura actual.
-* Análisis de ingeniería de eléctrico.
+* Análisis de ingeniería y eléctrico.
 * Estimación de periodo de recuperación.
 * Proponer inversor y cotizar equipos
 * Utilizar varios métodos de fondeo.
@@ -62,6 +62,6 @@ El grupo de trabajo es capaz de replicar el proyecto de la etapa 2 en diversos e
 ***
 ## Granja solar
 
-El grupo de trabajo es capaz de proponer e implementar una solución para el aprovechamiento de la energía solar a grán escala. Se conocen los retos se tiene la habilidad técnica, financiera y de liderazgo para afrontar todos los retos
+El grupo de trabajo es capaz de proponer e implementar una solución para el aprovechamiento de la energía solar a grán escala. Se conocen los retos; se tiene la habilidad técnica, financiera y de liderazgo para afrontar todos los retos tecnológicos y de normatividad que un megaproyrecyo supone.
 
 **Timeframe propuesto:** 2023
