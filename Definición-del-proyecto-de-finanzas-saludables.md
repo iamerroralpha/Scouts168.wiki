@@ -2,7 +2,7 @@
 # Etapa 1
 
 ***
-## concientización
+## Concientización
 
 Co la ayuda de expertos, se da a conocer a la comunidad los beneficios de tener finanzas saludables y los métodos e instrumentos financieros que pueden utilizar, como lo son:
 
