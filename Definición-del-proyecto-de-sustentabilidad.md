@@ -35,9 +35,9 @@ Implementar un sistema de irrigación automática para una plantación mediana, 
 
 Utilizar sistemas como los de [isla urbana](http://islaurbana.org/) para captar agua y utilizarla para diversas actividades de la iglesia, como:
 
--Beber
--Regar plantas
--Limpieza
+*Beber
+*Regar plantas
+*Limpieza
 
 **Timeframe propuesto:** 2020
 
